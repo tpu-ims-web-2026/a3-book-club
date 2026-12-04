@@ -1,0 +1,4 @@
+.DS_Store
+.env
+uploads/book-covers/*
+!uploads/book-covers/.gitkeep
