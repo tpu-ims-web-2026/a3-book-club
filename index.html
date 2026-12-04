@@ -1,11 +1,12 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>BookNest | Book Club</title>
+    <title>BookNest | Book Review Club</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -17,7 +18,6 @@
         <nav class="navbar">
 
             <a href="index.html" class="logo">
-                <span class="logo-icon">📚</span>
                 BookNest
             </a>
 
@@ -25,11 +25,14 @@
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About Us</a></li>
                 <li><a href="#books">Books</a></li>
-                <li><a href="#monthly-book">Book of the Month</a></li>
-                <li><a href="#join">Join the Club</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#join">Community</a></li>
             </ul>
 
-            <a href="#join" class="nav-button">Join Us</a>
+            <div class="nav-actions">
+                <a href="login.html" class="login-button">Log In</a>
+                <a href="register.html" class="nav-button">Sign Up</a>
+            </div>
 
         </nav>
     </header>
@@ -43,25 +46,31 @@
             <p class="hero-label">WELCOME TO BOOKNEST</p>
 
             <h1>
-                Discover the world
-                <span>through books.</span>
+                Every Book Has
+                <span>A Story to Share.</span>
             </h1>
 
             <p class="hero-description">
-                Discover new books, share your thoughts, and connect
-                with people who love reading. At BookNest, every
-                story brings a new beginning.
+                Discover amazing books, share your reviews,
+                rate your favorite stories, and connect with
+                a community of passionate readers.
             </p>
 
             <div class="hero-buttons">
-                <a href="#books" class="primary-button">Explore Books</a>
-                <a href="#about" class="secondary-button">Learn More</a>
+                <a href="#books" class="primary-button">
+                    Explore Books
+                </a>
+
+                <a href="register.html" class="secondary-button">
+                    Join Our Community
+                </a>
             </div>
 
         </div>
 
         <div class="hero-image">
-            <img src="images/hero-books.jpg" alt="A cozy reading space filled with books">
+            <img src="images/hero-books.jpg"
+                 alt="A cozy reading space">
         </div>
 
     </section>
@@ -74,13 +83,13 @@
 
             <p class="section-label">WHO WE ARE</p>
 
-            <h2>Reading is wonderful.<br>Reading together is even better.</h2>
+            <h2>A Community Built Around Books</h2>
 
             <p>
-                BookNest is a digital book club that brings together
-                people who love reading. Our goal is to discover new
-                worlds through books, gain different perspectives,
-                and share our reading experiences with others.
+                BookNest is a book review community where readers
+                discover books, share their opinions, and rate
+                their reading experiences. Every review matters
+                and every reader has a voice.
             </p>
 
         </div>
@@ -88,27 +97,42 @@
         <div class="about-cards">
 
             <div class="about-card">
-                <div class="about-icon">📖</div>
-                <h3>Discover New Stories</h3>
+
+                <div class="about-icon">📚</div>
+
+                <h3>Discover Books</h3>
+
                 <p>
-                    Explore books from different genres and expand your reading list.
+                    Explore books added by community members
+                    and find your next favorite story.
                 </p>
+
             </div>
 
             <div class="about-card">
-                <div class="about-icon">💬</div>
-                <h3>Share Your Thoughts</h3>
+
+                <div class="about-icon">⭐</div>
+
+                <h3>Rate and Review</h3>
+
                 <p>
-                    Share your opinions about books and discover different perspectives.
+                    Give books a rating from 1 to 5 stars
+                    and share your personal opinions.
                 </p>
+
             </div>
 
             <div class="about-card">
+
                 <div class="about-icon">🤝</div>
-                <h3>Read Together</h3>
+
+                <h3>Connect with Readers</h3>
+
                 <p>
-                    Meet fellow book lovers and enjoy a shared reading journey.
+                    Discover different perspectives and
+                    connect with people who love reading.
                 </p>
+
             </div>
 
         </div>
@@ -122,13 +146,16 @@
         <div class="section-title">
 
             <div>
-                <p class="section-label">OUR READING LIST</p>
+                <p class="section-label">EXPLORE OUR COLLECTION</p>
                 <h2>Featured Books</h2>
             </div>
 
-            <a href="#" class="view-all">View All Books →</a>
+            <a href="books.html" class="view-all">
+                View All Books →
+            </a>
 
         </div>
+
 
         <div class="book-grid">
 
@@ -136,13 +163,29 @@
             <div class="book-card">
 
                 <div class="book-cover">
-                    <img src="images/book1.jpg" alt="Madonna in a Fur Coat">
+                    <img src="images/book1.jpg"
+                         alt="Madonna in a Fur Coat">
                 </div>
 
                 <div class="book-info">
+
                     <h3>Madonna in a Fur Coat</h3>
-                    <p class="book-author">Sabahattin Ali</p>
+
+                    <p class="book-author">
+                        Sabahattin Ali
+                    </p>
+
+                    <div class="book-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-value">4.8/5</span>
+                    </div>
+
                     <span class="book-category">Novel</span>
+
+                    <a href="book-details.html" class="book-link">
+                        View Details →
+                    </a>
+
                 </div>
 
             </div>
@@ -152,13 +195,29 @@
             <div class="book-card">
 
                 <div class="book-cover">
-                    <img src="images/book2.jpg" alt="1984">
+                    <img src="images/book2.jpg"
+                         alt="1984">
                 </div>
 
                 <div class="book-info">
+
                     <h3>1984</h3>
-                    <p class="book-author">George Orwell</p>
+
+                    <p class="book-author">
+                        George Orwell
+                    </p>
+
+                    <div class="book-rating">
+                        <span class="stars">★★★★☆</span>
+                        <span class="rating-value">4.5/5</span>
+                    </div>
+
                     <span class="book-category">Dystopian Fiction</span>
+
+                    <a href="book-details.html" class="book-link">
+                        View Details →
+                    </a>
+
                 </div>
 
             </div>
@@ -168,13 +227,29 @@
             <div class="book-card">
 
                 <div class="book-cover">
-                    <img src="images/book3.jpg" alt="The Little Prince">
+                    <img src="images/book3.jpg"
+                         alt="The Little Prince">
                 </div>
 
                 <div class="book-info">
+
                     <h3>The Little Prince</h3>
-                    <p class="book-author">Antoine de Saint-Exupéry</p>
+
+                    <p class="book-author">
+                        Antoine de Saint-Exupéry
+                    </p>
+
+                    <div class="book-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-value">4.9/5</span>
+                    </div>
+
                     <span class="book-category">Fiction</span>
+
+                    <a href="book-details.html" class="book-link">
+                        View Details →
+                    </a>
+
                 </div>
 
             </div>
@@ -184,14 +259,153 @@
             <div class="book-card">
 
                 <div class="book-cover">
-                    <img src="images/book4.jpg" alt="Crime and Punishment">
+                    <img src="images/book4.jpg"
+                         alt="Crime and Punishment">
                 </div>
 
                 <div class="book-info">
+
                     <h3>Crime and Punishment</h3>
-                    <p class="book-author">Fyodor Dostoevsky</p>
+
+                    <p class="book-author">
+                        Fyodor Dostoevsky
+                    </p>
+
+                    <div class="book-rating">
+                        <span class="stars">★★★★☆</span>
+                        <span class="rating-value">4.6/5</span>
+                    </div>
+
                     <span class="book-category">Classic</span>
+
+                    <a href="book-details.html" class="book-link">
+                        View Details →
+                    </a>
+
                 </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ADD BOOK BUTTON -->
+        <div class="add-book-area">
+
+            <h3>Have a Book to Share?</h3>
+
+            <p>
+                Add your favorite book to our community collection.
+            </p>
+
+            <a href="add-book.html" class="primary-button">
+                + Add a Book
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- RECENT REVIEWS -->
+    <section class="recent-reviews" id="reviews">
+
+        <div class="section-title">
+
+            <div>
+                <p class="section-label">COMMUNITY VOICES</p>
+                <h2>Recent Reviews</h2>
+            </div>
+
+            <a href="reviews.html" class="view-all">
+                View All Reviews →
+            </a>
+
+        </div>
+
+
+        <div class="review-grid">
+
+            <!-- REVIEW 1 -->
+            <div class="review-card">
+
+                <div class="review-header">
+
+                    <div class="review-user">
+                        <div class="user-avatar">A</div>
+
+                        <div>
+                            <h3>Alex Morgan</h3>
+                            <p>BookNest Member</p>
+                        </div>
+                    </div>
+
+                    <span class="stars">★★★★★</span>
+
+                </div>
+
+                <h4>The Little Prince</h4>
+
+                <p>
+                    A beautiful story that reminds us to look
+                    beyond appearances. One of my favorite books!
+                </p>
+
+            </div>
+
+
+            <!-- REVIEW 2 -->
+            <div class="review-card">
+
+                <div class="review-header">
+
+                    <div class="review-user">
+                        <div class="user-avatar">S</div>
+
+                        <div>
+                            <h3>Sarah Wilson</h3>
+                            <p>BookNest Member</p>
+                        </div>
+                    </div>
+
+                    <span class="stars">★★★★☆</span>
+
+                </div>
+
+                <h4>1984</h4>
+
+                <p>
+                    A thought-provoking novel that makes you
+                    question society, freedom, and control.
+                </p>
+
+            </div>
+
+
+            <!-- REVIEW 3 -->
+            <div class="review-card">
+
+                <div class="review-header">
+
+                    <div class="review-user">
+                        <div class="user-avatar">J</div>
+
+                        <div>
+                            <h3>James Taylor</h3>
+                            <p>BookNest Member</p>
+                        </div>
+                    </div>
+
+                    <span class="stars">★★★★★</span>
+
+                </div>
+
+                <h4>Crime and Punishment</h4>
+
+                <p>
+                    A powerful psychological novel with
+                    unforgettable characters and deep ideas.
+                </p>
 
             </div>
 
@@ -200,52 +414,23 @@
     </section>
 
 
-    <!-- BOOK OF THE MONTH -->
-    <section class="monthly-book" id="monthly-book">
-
-        <div class="monthly-book-content">
-
-            <p class="section-label">OUR MONTHLY READ</p>
-
-            <h2>Book of the Month</h2>
-
-            <h3>Jonathan Livingston Seagull</h3>
-
-            <p class="monthly-author">Richard Bach</p>
-
-            <p>
-                An inspiring story about freedom, self-discovery,
-                breaking boundaries, and finding your own path.
-                This month, we are reading this book together,
-                discussing its ideas, and sharing our thoughts.
-            </p>
-
-            <a href="#join" class="primary-button">Join Our Reading Club</a>
-
-        </div>
-
-        <div class="monthly-book-image">
-            <img src="images/monthly-book.jpg" alt="Book of the month">
-        </div>
-
-    </section>
-
-
+    <!-- JOIN SECTION -->
     <section class="join-section" id="join">
 
         <div class="join-content">
 
-            <p class="section-label">YOU ARE WELCOME AT BOOKNEST</p>
+            <p class="section-label">BECOME A BOOKNEST MEMBER</p>
 
-            <h2>Ready to start<br>a new story?</h2>
+            <h2>Your Next Favorite Book<br>Is Waiting for You.</h2>
 
             <p>
-                Join our community of book lovers,
-                discover new books, and share your reading experience.
+                Join our reading community, add books,
+                write reviews, and discover stories
+                through the eyes of other readers.
             </p>
 
             <a href="register.html" class="join-button">
-                Join the Club →
+                Join BookNest →
             </a>
 
         </div>
@@ -261,7 +446,6 @@
             <div class="footer-brand">
 
                 <a href="index.html" class="logo">
-                    <span class="logo-icon">📚</span>
                     BookNest
                 </a>
 
@@ -274,12 +458,23 @@
 
             <div class="footer-links">
 
-                <h3>Quick Links</h3>
+                <h3>Explore</h3>
 
                 <a href="#home">Home</a>
                 <a href="#about">About Us</a>
                 <a href="#books">Books</a>
-                <a href="#monthly-book">Book of the Month</a>
+                <a href="#reviews">Reviews</a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Account</h3>
+
+                <a href="login.html">Log In</a>
+                <a href="register.html">Sign Up</a>
+                <a href="add-book.html">Add a Book</a>
 
             </div>
 
@@ -288,19 +483,19 @@
 
                 <h3>Community</h3>
 
-                <a href="#join">Sign Up</a>
-                <a href="#">Log In</a>
-                <a href="#">Contact</a>
+                <a href="#join">Join Us</a>
+                <a href="reviews.html">Member Reviews</a>
 
             </div>
 
         </div>
 
+
         <div class="footer-bottom">
 
             <p>© 2026 BookNest. All rights reserved.</p>
 
-            <p>Making the world a better place, one book at a time. 📖</p>
+            <p>Every book has a story to share.</p>
 
         </div>
 
