@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Books | BookNest</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/books.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="books-header">
+        <nav class="books-nav">
+            <a href="index.html" class="logo">BookNest</a>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="books.html" class="active">Books</a>
+                <a href="login.html">Login</a>
+                <a href="register.html" class="nav-button">Join Us</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- PAGE INTRO -->
+    <main class="books-page">
+
+        <section class="books-intro">
+            <p class="section-label">DISCOVER YOUR NEXT READ</p>
+            <h1>Explore Our Collection</h1>
+            <p>
+                Find your next favorite book and discover
+                what other readers think about it.
+            </p>
+        </section>
+
+        <!-- SEARCH AND FILTER -->
+        <section class="book-controls">
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="bookSearch"
+                    placeholder="Search by book title or author..."
+                >
+            </div>
+
+            <div class="filter-box">
+                <select id="categoryFilter">
+                    <option value="all">All Categories</option>
+                    <option value="fiction">Fiction</option>
+                    <option value="fantasy">Fantasy</option>
+                    <option value="romance">Romance</option>
+                    <option value="mystery">Mystery</option>
+                    <option value="classic">Classic</option>
+                </select>
+            </div>
+
+        </section>
+
+        <!-- BOOK COLLECTION -->
+        <section class="collection-section">
+
+            <div class="collection-heading">
+                <h2>All Books</h2>
+                <p id="bookCount">6 books available</p>
+            </div>
+
+            <div class="books-grid" id="booksGrid">
+
+                <!-- BOOK 1 -->
+                <article class="book-card" data-category="classic">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780141439518-L.jpg"
+                         alt="Pride and Prejudice cover">
+
+                    <div class="book-info">
+                        <span class="book-category">Classic</span>
+                        <h3>Pride and Prejudice</h3>
+                        <p class="book-author">Jane Austen</p>
+                        <div class="book-rating">★ 4.8</div>
+                        <a href="#" class="book-link">View Details →</a>
+                    </div>
+                </article>
+
+                <!-- BOOK 2 -->
+                <article class="book-card" data-category="fantasy">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780547928227-L.jpg"
+                         alt="The Hobbit cover">
+
+                    <div class="book-info">
+                        <span class="book-category">Fantasy</span>
+                        <h3>The Hobbit</h3>
+                        <p class="book-author">J.R.R. Tolkien</p>
+                        <div class="book-rating">★ 4.9</div>
+                        <a href="#" class="book-link">View Details →</a>
+                    </div>
+                </article>
+
+                <!-- BOOK 3 -->
+                <article class="book-card" data-category="fiction">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780743273565-L.jpg"
+                         alt="The Great Gatsby cover">
+
+                    <div class="book-info">
+                        <span class="book-category">Fiction</span>
+                        <h3>The Great Gatsby</h3>
+                        <p class="book-author">F. Scott Fitzgerald</p>
+                        <div class="book-rating">★ 4.5</div>
+                        <a href="#" class="book-link">View Details →</a>
+                    </div>
+                </article>
+
+                <!-- BOOK 4 -->
+                <article class="book-card" data-category="mystery">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780062073488-L.jpg"
+                         alt="And Then There Were None cover">
+
+                    <div class="book-info">
+                        <span class="book-category">Mystery</span>
+                        <h3>And Then There Were None</h3>
+                        <p class="book-author">Agatha Christie</p>
+                        <div class="book-rating">★ 4.7</div>
+                        <a href="#" class="book-link">View Details →</a>
+                    </div>
+                </article>
+
+                <!-- BOOK 5 -->
+                <article class="book-card" data-category="romance">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780141439600-L.jpg"
+                         alt="Jane Eyre cover">
+
+                    <div class="book-info">
+                        <span class="book-category">Romance</span>
+                        <h3>Jane Eyre</h3>
+                        <p class="book-author">Charlotte Brontë</p>
+                        <div class="book-rating">★ 4.6</div>
+                        <a href="#" class="book-link">View Details →</a>
+                    </div>
+                </article>
+
+                <!-- BOOK 6 -->
+                <article class="book-card" data-category="fiction">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg"
+                         alt="1984 cover">
+
+                    <div class="book-info">
+                        <span class="book-category">Fiction</span>
+                        <h3>1984</h3>
+                        <p class="book-author">George Orwell</p>
+                        <div class="book-rating">★ 4.8</div>
+                        <a href="#" class="book-link">View Details →</a>
+                    </div>
+                </article>
+
+            </div>
+
+            <p id="noResults" hidden>No books found.</p>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="books-footer">
+        <p>© 2026 BookNest. Read, Review, Connect.</p>
+    </footer>
+
+    <script src="js/books.js"></script>
+
+</body>
+</html>
