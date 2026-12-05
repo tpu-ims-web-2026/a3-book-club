@@ -1,0 +1,330 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Register | BookNest</title>
+
+    <link rel="stylesheet" href="css/register.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="logo">
+            <a href="index.html">BookNest</a>
+        </div>
+
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="books.html">Books</a>
+            <a href="club.html">Our Club</a>
+        </nav>
+
+        <div class="nav-buttons">
+            <a href="login.html" class="login-btn">Login</a>
+        </div>
+
+    </header>
+
+
+    <!-- REGISTER SECTION -->
+    <main>
+
+        <section class="register-section">
+
+            <div class="register-container">
+
+                <!-- REGISTER INTRO -->
+                <div class="register-intro">
+
+                    <p class="section-label">JOIN OUR COMMUNITY</p>
+
+                    <h1>Create Your BookNest Account</h1>
+
+                    <p>
+                        Become a member of BookNest.
+                        Discover new books, share your reviews
+                        and connect with passionate readers.
+                    </p>
+
+                </div>
+
+
+                <!-- REGISTER FORM -->
+                <div class="register-form-container">
+
+                    <h2>Create Account</h2>
+
+                    <p class="form-description">
+                        Fill in the information below to get started.
+                    </p>
+
+
+                    <!-- SUCCESS MESSAGE -->
+                    <div class="success-message"
+                         id="success-message"
+                         role="status"
+                         hidden>
+
+                        Your account has been created successfully!
+
+                    </div>
+
+
+                    <!-- ERROR MESSAGE -->
+                    <div class="error-message"
+                         id="error-message"
+                         role="alert"
+                         hidden>
+
+                        Please check your information and try again.
+
+                    </div>
+
+
+                    <!-- REGISTER FORM -->
+                    <form action="php/register.php"
+                          method="POST"
+                          id="register-form">
+
+                        <!-- NAME -->
+                        <div class="form-group">
+
+                            <label for="name">Full Name</label>
+
+                            <input
+                                type="text"
+                                id="name"
+                                name="name"
+                                placeholder="Enter your full name"
+                                autocomplete="name"
+                                required
+                            >
+
+                        </div>
+
+
+                        <!-- EMAIL -->
+                        <div class="form-group">
+
+                            <label for="email">Email Address</label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="Enter your email"
+                                autocomplete="email"
+                                required
+                            >
+
+                        </div>
+
+
+                        <!-- PASSWORD -->
+                        <div class="form-group">
+
+                            <label for="password">Password</label>
+
+                            <div class="password-wrapper">
+
+                                <input
+                                    type="password"
+                                    id="password"
+                                    name="password"
+                                    placeholder="Create a password"
+                                    autocomplete="new-password"
+                                    minlength="8"
+                                    required
+                                >
+
+                                <button
+                                    type="button"
+                                    class="toggle-password"
+                                    data-target="password"
+                                    aria-label="Show password"
+                                    aria-pressed="false"
+                                >
+                                    Show
+                                </button>
+
+                            </div>
+
+                            <small>
+                                Password must contain at least 8 characters.
+                            </small>
+
+                        </div>
+
+
+                        <!-- CONFIRM PASSWORD -->
+                        <div class="form-group">
+
+                            <label for="confirm-password">
+                                Confirm Password
+                            </label>
+
+                            <div class="password-wrapper">
+
+                                <input
+                                    type="password"
+                                    id="confirm-password"
+                                    name="confirm_password"
+                                    placeholder="Enter your password again"
+                                    autocomplete="new-password"
+                                    minlength="8"
+                                    required
+                                >
+
+                                <button
+                                    type="button"
+                                    class="toggle-password"
+                                    data-target="confirm-password"
+                                    aria-label="Show password"
+                                    aria-pressed="false"
+                                >
+                                    Show
+                                </button>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- TERMS -->
+                        <div class="form-options">
+
+                            <label class="terms-label">
+
+                                <input
+                                    type="checkbox"
+                                    name="terms"
+                                    value="accepted"
+                                    required
+                                >
+
+                                I agree to the Terms and Conditions.
+
+                            </label>
+
+                        </div>
+
+
+                        <!-- REGISTER BUTTON -->
+                        <button type="submit" class="register-submit-btn">
+                            Create Account
+                        </button>
+
+                    </form>
+
+
+                    <!-- LOGIN LINK -->
+                    <div class="login-link">
+
+                        <p>
+                            Already have an account?
+                            <a href="login.html">Login</a>
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-about">
+
+                <h2>BookNest</h2>
+
+                <p>
+                    Discover books, share reviews
+                    and connect with readers.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="books.html">Books</a>
+                <a href="club.html">Our Club</a>
+
+            </div>
+
+
+            <div class="footer-account">
+
+                <h3>Account</h3>
+
+                <a href="login.html">Login</a>
+                <a href="register.html">Register</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>&copy; 2026 BookNest. All Rights Reserved.</p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- PASSWORD SHOW / HIDE -->
+    <script>
+
+        const toggleButtons = document.querySelectorAll(".toggle-password");
+
+        toggleButtons.forEach(button => {
+
+            button.addEventListener("click", function () {
+
+                const targetId = this.getAttribute("data-target");
+                const passwordField = document.getElementById(targetId);
+
+                if (passwordField.type === "password") {
+
+                    passwordField.type = "text";
+                    this.textContent = "Hide";
+                    this.setAttribute("aria-label", "Hide password");
+                    this.setAttribute("aria-pressed", "true");
+
+                } else {
+
+                    passwordField.type = "password";
+                    this.textContent = "Show";
+                    this.setAttribute("aria-label", "Show password");
+                    this.setAttribute("aria-pressed", "false");
+
+                }
+
+            });
+
+        });
+
+    </script>
+
+</body>
+</html>
