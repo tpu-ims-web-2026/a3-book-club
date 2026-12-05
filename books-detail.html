@@ -39,87 +39,81 @@
 
 
         <!-- BOOK INFORMATION -->
-        <section class="book-detail">
+<section class="book-detail">
 
-            <div class="book-cover">
+    <div class="book-cover">
 
-                <img
-                    src="images/book-cover.jpg"
-                    alt="Book cover">
+        <img id="book-image"
+             src=""
+             alt="Book cover">
 
-            </div>
+    </div>
 
+    <div class="book-info">
 
-            <div class="book-info">
+        <p class="section-label">BOOK DETAILS</p>
 
-                <p class="section-label">
-                    BOOK DETAILS
-                </p>
+        <h1 id="book-title">Book Title</h1>
 
-                <h1>Book Title</h1>
+        <p class="author" id="book-author">By Author Name</p>
 
-                <p class="author">
-                    By Author Name
-                </p>
+        <p class="description" id="book-description">
+            Book description will appear here.
+        </p>
 
-                <p class="description">
-                    This section contains a detailed description
-                    of the selected book. Readers can learn more
-                    about the story, its characters and its themes.
-                </p>
+        <div class="book-meta">
 
-                <div class="book-meta">
+            <p>
+                <strong>Genre:</strong>
+                <span id="book-genre"></span>
+            </p>
 
-                    <p>
-                        <strong>Genre:</strong>
-                        Fiction
-                    </p>
+            <p>
+                <strong>Publication Year:</strong>
+                <span id="book-year"></span>
+            </p>
 
-                    <p>
-                        <strong>Publication Year:</strong>
-                        2024
-                    </p>
+        </div>
 
-                </div>
+    </div>
 
-            </div>
-
-        </section>
+</section>
 
 
-        <!-- BOOK RATING -->
-        <section class="rating-section">
+        
+<!-- BOOK RATING -->
+<section class="rating-section">
 
-            <h2>Book Rating</h2>
+    <h2>Book Rating</h2>
 
-            <div class="rating-summary">
+    <div class="rating-summary">
 
-                <div class="average-rating">
+        <div class="average-rating">
 
-                    <span class="rating-number">
-                        4.5
-                    </span>
+            <span class="rating-number" id="book-rating">
+                —
+            </span>
 
-                    <span class="stars">
-                        ★★★★★
-                    </span>
+            <span class="stars" id="book-stars">
+                ☆☆☆☆☆
+            </span>
 
-                    <p>Average Rating</p>
+            <p id="rating-label">Not Rated Yet</p>
 
-                </div>
+        </div>
 
+        <div class="review-count">
 
-                <div class="review-count">
+            <h3 id="review-count">0</h3>
 
-                    <h3>24</h3>
+            <p>Total Reviews</p>
 
-                    <p>Total Reviews</p>
+        </div>
 
-                </div>
+    </div>
 
-            </div>
+</section>
 
-        </section>
 
 
         <!-- MEMBER REVIEWS -->
@@ -249,10 +243,10 @@
             <form action="php/add-review.php" method="POST">
 
                 <input
-                    type="hidden"
-                    name="book_id"
-                    value="1">
-
+    type="hidden"
+    name="book_id"
+    id="review-book-id"
+    value="1">
 
                 <label for="rating">
                     Your Rating
@@ -365,6 +359,179 @@
         </p>
 
     </footer>
+
+<script>
+
+// BOOK DATABASE 
+
+const books = {
+
+    1: {
+        title: "Pride and Prejudice",
+        author: "Jane Austen",
+        image: "https://covers.openlibrary.org/b/isbn/9780141439518-L.jpg",
+        genre: "Classic",
+        year: "1813",
+        rating: "4.8",
+        description: "A classic novel about love, family, social class and misunderstandings in English society."
+    },
+
+    2: {
+        title: "The Hobbit",
+        author: "J.R.R. Tolkien",
+        image: "https://covers.openlibrary.org/b/isbn/9780547928227-L.jpg",
+        genre: "Fantasy",
+        year: "1937",
+        rating: "4.9",
+        description: "Bilbo Baggins embarks on an unexpected adventure with a group of dwarves to reclaim their lost treasure."
+    },
+
+    3: {
+        title: "The Great Gatsby",
+        author: "F. Scott Fitzgerald",
+        image: "https://covers.openlibrary.org/b/isbn/9780743273565-L.jpg",
+        genre: "Fiction",
+        year: "1925",
+        rating: "4.5",
+        description: "A story of wealth, ambition, love and the American Dream during the Jazz Age."
+    },
+
+    4: {
+        title: "And Then There Were None",
+        author: "Agatha Christie",
+        image: "https://covers.openlibrary.org/b/isbn/9780062073488-L.jpg",
+        genre: "Mystery",
+        year: "1939",
+        rating: "4.7",
+        description: "Ten strangers are invited to an isolated island, where mysterious events begin to unfold."
+    },
+
+    5: {
+        title: "Jane Eyre",
+        author: "Charlotte Brontë",
+        image: "https://covers.openlibrary.org/b/isbn/9780141439600-L.jpg",
+        genre: "Romance",
+        year: "1847",
+        rating: "4.6",
+        description: "Jane Eyre tells the story of a young woman's journey toward independence, love and self-respect."
+    },
+
+    6: {
+        title: "1984",
+        author: "George Orwell",
+        image: "https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg",
+        genre: "Fiction",
+        year: "1949",
+        rating: "4.8",
+        description: "A dystopian novel about a society controlled by surveillance, propaganda and an authoritarian government."
+    },
+
+    7: {
+        title: "Madonna in a Fur Coat",
+        author: "Sabahattin Ali",
+        image: "https://covers.openlibrary.org/b/isbn/9780241293850-L.jpg",
+        genre: "Novel",
+        year: "1943",
+        rating: "0",
+        description: "A moving novel about love, loneliness and the emotional world of Raif Efendi and Maria Puder."
+    },
+
+    8: {
+        title: "The Little Prince",
+        author: "Antoine de Saint-Exupéry",
+        image: "https://covers.openlibrary.org/b/isbn/9780156012195-L.jpg",
+        genre: "Fiction",
+        year: "1943",
+        rating: "0",
+        description: "A philosophical tale about friendship, love, innocence and the meaning of life."
+    },
+
+    9: {
+        title: "Crime and Punishment",
+        author: "Fyodor Dostoevsky",
+        image: "https://covers.openlibrary.org/b/isbn/9780140449136-L.jpg",
+        genre: "Classic",
+        year: "1866",
+        rating: "0",
+        description: "A psychological novel exploring guilt, morality and redemption through the story of Raskolnikov."
+    }
+
+};
+
+
+// GET BOOK ID FROM URL
+const urlParams = new URLSearchParams(window.location.search);
+const bookId = urlParams.get("id");
+
+const selectedBook = books[bookId];
+
+
+// DISPLAY SELECTED BOOK
+if (selectedBook) {
+
+    document.getElementById("book-image").src = selectedBook.image;
+    document.getElementById("book-image").alt = selectedBook.title + " cover";
+
+    document.getElementById("book-title").textContent = selectedBook.title;
+
+    document.getElementById("book-author").textContent =
+        "By " + selectedBook.author;
+
+    document.getElementById("book-description").textContent =
+        selectedBook.description;
+
+    document.getElementById("book-genre").textContent =
+        selectedBook.genre;
+
+    document.getElementById("book-year").textContent =
+        selectedBook.year;
+
+    // INITIAL BOOK RATING
+const averageRating = null;
+const totalReviews = 0;
+
+document.getElementById("book-rating").textContent =
+    averageRating === null ? "—" : averageRating.toFixed(1);
+
+document.getElementById("book-stars").textContent =
+    averageRating === null ? "☆☆☆☆☆" : "★★★★★";
+
+document.getElementById("rating-label").textContent =
+    averageRating === null ? "Not Rated Yet" : "Average Rating";
+
+document.getElementById("review-count").textContent =
+    totalReviews;
+
+    document.getElementById("review-book-id").value = bookId;
+
+    document.title = selectedBook.title + " | BookNest";
+
+    // Update admin edit link
+    const editBookLink = document.querySelector(
+        '.admin-book-actions a.edit-btn'
+    );
+
+    if (editBookLink) {
+        editBookLink.href = "admin/edit-book.php?id=" + bookId;
+    }
+
+    // Update delete book ID
+    const deleteBookInput = document.querySelector(
+        '.admin-book-actions input[name="book_id"]'
+    );
+
+    if (deleteBookInput) {
+        deleteBookInput.value = bookId;
+    }
+
+} else {
+
+    document.querySelector("main").innerHTML =
+        "<h2>Book not found. Please return to the books page.</h2>" +
+        '<a href="books.html">Back to Books</a>';
+
+}
+</script>
 
 </body>
 
