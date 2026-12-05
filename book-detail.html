@@ -1,10 +1,13 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Book Details | BookNest</title>
+
     <link rel="stylesheet" href="css/book-detail.css">
 </head>
 
@@ -12,7 +15,10 @@
 
     <!-- HEADER -->
     <header class="header">
-        <div class="logo">BookNest</div>
+
+        <a href="index.html" class="logo">
+            BookNest
+        </a>
 
         <nav class="navbar">
             <a href="index.html">Home</a>
@@ -20,24 +26,41 @@
             <a href="reviews.html">Reviews</a>
             <a href="profile.html">My Profile</a>
         </nav>
+
     </header>
 
+
     <main>
+
+        <!-- BACK TO BOOKS -->
+        <div class="back-link">
+            <a href="books.html">← Back to Books</a>
+        </div>
+
 
         <!-- BOOK INFORMATION -->
         <section class="book-detail">
 
             <div class="book-cover">
-                <img src="images/book-cover.jpg" alt="Book Cover">
+
+                <img
+                    src="images/book-cover.jpg"
+                    alt="Book cover">
+
             </div>
+
 
             <div class="book-info">
 
-                <p class="section-label">BOOK DETAILS</p>
+                <p class="section-label">
+                    BOOK DETAILS
+                </p>
 
                 <h1>Book Title</h1>
 
-                <p class="author">By Author Name</p>
+                <p class="author">
+                    By Author Name
+                </p>
 
                 <p class="description">
                     This section contains a detailed description
@@ -45,13 +68,24 @@
                     about the story, its characters and its themes.
                 </p>
 
-                <p><strong>Genre:</strong> Fiction</p>
+                <div class="book-meta">
 
-                <p><strong>Publication Year:</strong> 2024</p>
+                    <p>
+                        <strong>Genre:</strong>
+                        Fiction
+                    </p>
+
+                    <p>
+                        <strong>Publication Year:</strong>
+                        2024
+                    </p>
+
+                </div>
 
             </div>
 
         </section>
+
 
         <!-- BOOK RATING -->
         <section class="rating-section">
@@ -61,106 +95,208 @@
             <div class="rating-summary">
 
                 <div class="average-rating">
-                    <span class="rating-number">4.5</span>
-                    <span class="stars">★★★★★</span>
+
+                    <span class="rating-number">
+                        4.5
+                    </span>
+
+                    <span class="stars">
+                        ★★★★★
+                    </span>
+
                     <p>Average Rating</p>
+
                 </div>
 
+
                 <div class="review-count">
+
                     <h3>24</h3>
+
                     <p>Total Reviews</p>
+
                 </div>
 
             </div>
 
         </section>
 
+
         <!-- MEMBER REVIEWS -->
         <section class="reviews-section">
 
             <div class="section-header">
-                <h2>Member Reviews</h2>
+
+                <div>
+                    <p class="section-label">
+                        COMMUNITY OPINIONS
+                    </p>
+
+                    <h2>Member Reviews</h2>
+                </div>
+
             </div>
 
+
+            <!-- REVIEW CARD 1 -->
             <div class="review-card">
 
                 <div class="review-header">
-                    <h3>Member Name</h3>
-                    <span class="stars">★★★★★</span>
+
+                    <div class="member-info">
+
+                        <h3>Member Name</h3>
+
+                        <span class="member-label">
+                            Community Member
+                        </span>
+
+                    </div>
+
+                    <span class="stars">
+                        ★★★★★
+                    </span>
+
                 </div>
 
-                <p class="review-date">December 1, 2026</p>
+                <p class="review-date">
+                    December 1, 2026
+                </p>
 
                 <p class="review-text">
                     An amazing book! The story was engaging
                     and the characters were well developed.
                 </p>
 
-                <!-- ADMIN REVIEW ACTIONS -->
-                <div class="admin-actions">
-                    <button class="edit-btn">Edit Review</button>
-                    <button class="delete-btn">Delete Review</button>
+
+                <!-- MEMBER'S OWN REVIEW -->
+                <span class="own-review-label">
+                    Your Review
+                </span>
+
+
+                <!-- REVIEW ACTIONS -->
+                <div class="review-actions">
+
+                    <a href="edit-review.html" class="edit-btn">
+                        Edit Review
+                    </a>
+
+                    <button type="button" class="delete-btn">
+                        Delete Review
+                    </button>
+
                 </div>
 
             </div>
 
+
+            <!-- REVIEW CARD 2 -->
             <div class="review-card">
 
                 <div class="review-header">
-                    <h3>Another Member</h3>
-                    <span class="stars">★★★★☆</span>
+
+                    <div class="member-info">
+
+                        <h3>Another Member</h3>
+
+                        <span class="member-label">
+                            Community Member
+                        </span>
+
+                    </div>
+
+                    <span class="stars">
+                        ★★★★☆
+                    </span>
+
                 </div>
 
-                <p class="review-date">November 28, 2026</p>
+                <p class="review-date">
+                    November 28, 2026
+                </p>
 
                 <p class="review-text">
                     A very interesting read. I would recommend
                     this book to other readers.
                 </p>
 
-                <div class="admin-actions">
-                    <button class="edit-btn">Edit Review</button>
-                    <button class="delete-btn">Delete Review</button>
-                </div>
+            </div>
+
+
+            <!-- EMPTY REVIEWS MESSAGE -->
+            <div class="no-reviews">
+
+                <p>
+                    No reviews yet. Be the first to share
+                    your thoughts about this book.
+                </p>
 
             </div>
 
         </section>
 
+
         <!-- ADD A REVIEW -->
         <section class="add-review-section">
+
+            <p class="section-label">
+                SHARE YOUR THOUGHTS
+            </p>
 
             <h2>Write Your Review</h2>
 
             <form action="php/add-review.php" method="POST">
 
-                <input type="hidden" name="book_id" value="1">
+                <input
+                    type="hidden"
+                    name="book_id"
+                    value="1">
 
-                <label for="rating">Your Rating</label>
 
-                <select name="rating" id="rating" required>
-                    <option value="">Select Rating</option>
+                <label for="rating">
+                    Your Rating
+                </label>
+
+                <select
+                    name="rating"
+                    id="rating"
+                    required>
+
+                    <option value="">
+                        Select Rating
+                    </option>
+
                     <option value="1">1 Star</option>
                     <option value="2">2 Stars</option>
                     <option value="3">3 Stars</option>
                     <option value="4">4 Stars</option>
                     <option value="5">5 Stars</option>
+
                 </select>
 
-                <label for="review">Your Review</label>
+
+                <label for="review">
+                    Your Review
+                </label>
 
                 <textarea
                     id="review"
                     name="review_text"
                     placeholder="Write your thoughts about this book..."
-                    required
-                ></textarea>
+                    required></textarea>
 
-                <button type="submit" class="submit-btn">
+
+                <button
+                    type="submit"
+                    class="submit-btn">
+
                     Submit Review
+
                 </button>
 
             </form>
+
 
             <p class="review-notice">
                 You can submit only one review per book.
@@ -168,24 +304,48 @@
 
         </section>
 
-        <!-- ADMIN BOOK ACTIONS -->
+
+        <!-- ADMIN BOOK MANAGEMENT -->
         <section class="admin-book-actions">
 
-            <h2>Admin Book Management</h2>
+            <p class="section-label">
+                ADMIN PANEL
+            </p>
+
+            <h2>Book Management</h2>
+
+            <p class="admin-description">
+                Administrators can edit or remove books
+                from the collection.
+            </p>
+
 
             <div class="admin-buttons">
 
-                <a href="admin/edit-book.php?id=1" class="edit-btn">
+                <a
+                    href="admin/edit-book.php?id=1"
+                    class="edit-btn">
+
                     Edit Book
+
                 </a>
 
-                <form action="php/delete-book.php" method="POST"
-                      onsubmit="return confirm('Are you sure you want to delete this book?');">
 
-                    <input type="hidden" name="book_id" value="1">
+                <form
+                    action="php/delete-book.php"
+                    method="POST">
 
-                    <button type="submit" class="delete-btn">
+                    <input
+                        type="hidden"
+                        name="book_id"
+                        value="1">
+
+                    <button
+                        type="submit"
+                        class="delete-btn">
+
                         Delete Book
+
                     </button>
 
                 </form>
@@ -196,10 +356,16 @@
 
     </main>
 
+
     <!-- FOOTER -->
     <footer class="footer">
-        <p>&copy; 2026 BookNest. All Rights Reserved.</p>
+
+        <p>
+            &copy; 2026 BookNest. All Rights Reserved.
+        </p>
+
     </footer>
 
 </body>
+
 </html>
