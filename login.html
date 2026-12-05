@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | BookNest</title>
+
+    <link rel="stylesheet" href="css/login.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="logo">
+            <a href="index.html">BookNest</a>
+        </div>
+
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="books.html">Books</a>
+            <a href="club.html">Our Club</a>
+        </nav>
+
+        <div class="nav-buttons">
+            <a href="register.html" class="register-btn">Join Us</a>
+        </div>
+
+    </header>
+
+
+    <!-- LOGIN SECTION -->
+    <main>
+
+        <section class="login-section">
+
+            <div class="login-container">
+
+                <!-- LOGIN INTRO -->
+                <div class="login-intro">
+
+                    <p class="section-label">WELCOME BACK</p>
+
+                    <h1>Login to BookNest</h1>
+
+                    <p>
+                        Continue your reading journey.
+                        Discover books, share reviews
+                        and connect with other readers.
+                    </p>
+
+                </div>
+
+
+                <!-- LOGIN FORM -->
+                <div class="login-form-container">
+
+                    <h2>Sign In</h2>
+
+                    <p class="form-description">
+                        Enter your account details below.
+                    </p>
+
+                    <!-- ERROR MESSAGE -->
+                    <div class="error-message" id="error-message"
+                         role="alert" hidden>
+                        Invalid email or password. Please try again.
+                    </div>
+
+
+                    <form action="php/login.php" method="POST"
+                          id="login-form">
+
+                        <!-- EMAIL -->
+                        <div class="form-group">
+
+                            <label for="email">Email Address</label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="Enter your email"
+                                autocomplete="email"
+                                required
+                            >
+
+                        </div>
+
+
+                        <!-- PASSWORD -->
+                        <div class="form-group">
+
+                            <label for="password">Password</label>
+
+                            <div class="password-wrapper">
+
+                                <input
+                                    type="password"
+                                    id="password"
+                                    name="password"
+                                    placeholder="Enter your password"
+                                    autocomplete="current-password"
+                                    required
+                                >
+
+                                <button
+                                    type="button"
+                                    id="toggle-password"
+                                    class="toggle-password"
+                                    aria-label="Show password"
+                                    aria-pressed="false"
+                                >
+                                    Show
+                                </button>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- REMEMBER ME -->
+                        <div class="form-options">
+
+                            <label class="remember-me">
+                                <input
+                                    type="checkbox"
+                                    name="remember_me"
+                                    value="1"
+                                >
+                                Remember Me
+                            </label>
+
+                        </div>
+
+
+                        <!-- LOGIN BUTTON -->
+                        <button type="submit" class="login-btn">
+                            Login
+                        </button>
+
+                    </form>
+
+
+                    <!-- REGISTER LINK -->
+                    <div class="register-link">
+
+                        <p>
+                            Don't have an account?
+                            <a href="register.html">Create an Account</a>
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-about">
+
+                <h2>BookNest</h2>
+
+                <p>
+                    Discover books, share reviews
+                    and connect with readers.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="books.html">Books</a>
+                <a href="club.html">Our Club</a>
+
+            </div>
+
+            <div class="footer-account">
+
+                <h3>Account</h3>
+
+                <a href="login.html">Login</a>
+                <a href="register.html">Register</a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>&copy; 2026 BookNest. All Rights Reserved.</p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- PASSWORD VISIBILITY -->
+    <script>
+        const passwordInput = document.getElementById("password");
+        const toggleButton = document.getElementById("toggle-password");
+
+        toggleButton.addEventListener("click", function () {
+
+            if (passwordInput.type === "password") {
+
+                passwordInput.type = "text";
+                toggleButton.textContent = "Hide";
+                toggleButton.setAttribute("aria-label", "Hide password");
+                toggleButton.setAttribute("aria-pressed", "true");
+
+            } else {
+
+                passwordInput.type = "password";
+                toggleButton.textContent = "Show";
+                toggleButton.setAttribute("aria-label", "Show password");
+                toggleButton.setAttribute("aria-pressed", "false");
+
+            }
+
+        });
+    </script>
+
+</body>
+</html>
