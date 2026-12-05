@@ -1,0 +1,720 @@
+/* =====================================
+   BOOKNEST - COLOR PALETTE
+===================================== */
+
+:root {
+    --olive: #354B3C;
+    --olive-dark: #26392D;
+    --sage: #A3AD98;
+    --coffee: #B69A7C;
+    --cream: #F3EBDD;
+    --brown: #514438;
+    --white: #FFFFFF;
+    --gray: #817D75;
+    --border: #E5DED2;
+}
+
+/* GLOBAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: var(--cream);
+    color: var(--brown);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+/* =====================================
+   NAVBAR
+===================================== */
+
+header {
+    background-color: var(--cream);
+    width: 100%;
+}
+
+.navbar {
+    max-width: 1250px;
+    margin: auto;
+    padding: 22px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.logo {
+    color: var(--olive);
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: -1px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav-links a {
+    color: var(--brown);
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--coffee);
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.login-button {
+    color: var(--olive);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.nav-button {
+    background-color: var(--olive);
+    color: var(--white);
+    padding: 11px 23px;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.nav-button:hover {
+    background-color: var(--olive-dark);
+}
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.hero {
+    max-width: 1250px;
+    min-height: 570px;
+    margin: auto;
+    padding: 70px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-label {
+    color: var(--coffee);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 {
+    color: var(--olive);
+    font-size: 54px;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.hero-content h1 span {
+    display: block;
+    color: var(--coffee);
+}
+
+.hero-description {
+    color: var(--gray);
+    font-size: 16px;
+    max-width: 480px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.primary-button {
+    background-color: var(--olive);
+    color: var(--white);
+    padding: 14px 25px;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+.primary-button:hover {
+    background-color: var(--olive-dark);
+}
+
+.secondary-button {
+    color: var(--olive);
+    border: 1px solid var(--olive);
+    padding: 13px 24px;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+.secondary-button:hover {
+    background-color: var(--olive);
+    color: var(--white);
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+/* =====================================
+   ABOUT SECTION
+===================================== */
+
+.about {
+    background-color: var(--white);
+    padding: 85px 5%;
+}
+
+.section-heading {
+    max-width: 700px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.section-heading h2 {
+    color: var(--olive);
+    font-size: 36px;
+    margin-bottom: 18px;
+}
+
+.section-heading > p:last-child {
+    color: var(--gray);
+    font-size: 15px;
+}
+
+.about-cards {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.about-card {
+    background-color: var(--cream);
+    padding: 35px 25px;
+    text-align: center;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    transition: transform 0.3s ease;
+}
+
+.about-card:hover {
+    transform: translateY(-5px);
+}
+
+.about-icon {
+    font-size: 32px;
+    margin-bottom: 18px;
+}
+
+.about-card h3 {
+    color: var(--olive);
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.about-card p {
+    color: var(--gray);
+    font-size: 14px;
+}
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .about-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .hero-image img {
+        height: 280px;
+    }
+
+    .about-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+}
+
+/* =====================================
+   FEATURED BOOKS
+===================================== */
+
+.featured-books {
+    max-width: 1250px;
+    margin: auto;
+    padding: 85px 5%;
+    background-color: var(--cream);
+}
+
+.section-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.section-label {
+    color: var(--coffee);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.section-title h2 {
+    color: var(--olive);
+    font-size: 34px;
+}
+
+.view-all {
+    color: var(--olive);
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.view-all:hover {
+    color: var(--coffee);
+}
+
+.book-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.book-card {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.book-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(38, 57, 45, 0.12);
+}
+
+.book-cover {
+    height: 260px;
+    background-color: #E9E1D5;
+    overflow: hidden;
+}
+
+.book-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.book-info {
+    padding: 20px;
+}
+
+.book-info h3 {
+    color: var(--olive);
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.book-author {
+    color: var(--gray);
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.book-rating {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.stars {
+    color: #D5A642;
+    letter-spacing: 2px;
+}
+
+.rating-value {
+    color: var(--brown);
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.book-category {
+    display: inline-block;
+    background-color: var(--cream);
+    color: var(--olive);
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.book-link {
+    display: block;
+    color: var(--olive);
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.book-link:hover {
+    color: var(--coffee);
+}
+
+.add-book-area {
+    text-align: center;
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 40px 20px;
+    margin-top: 45px;
+}
+
+.add-book-area h3 {
+    color: var(--olive);
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.add-book-area p {
+    color: var(--gray);
+    margin-bottom: 22px;
+}
+
+/* =====================================
+   RECENT REVIEWS
+===================================== */
+
+.recent-reviews {
+    background-color: var(--white);
+    padding: 85px 5%;
+}
+
+.recent-reviews .section-title {
+    max-width: 1150px;
+    margin: 0 auto 35px;
+}
+
+.review-grid {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.review-card {
+    background-color: var(--cream);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.review-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(38, 57, 45, 0.08);
+}
+
+.review-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 22px;
+}
+
+.review-user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.user-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background-color: var(--olive);
+    color: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.review-user h3 {
+    color: var(--olive);
+    font-size: 15px;
+}
+
+.review-user p {
+    color: var(--gray);
+    font-size: 12px;
+}
+
+.review-card h4 {
+    color: var(--olive);
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.review-card > p {
+    color: var(--gray);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* =====================================
+   JOIN SECTION
+===================================== */
+
+.join-section {
+    background-color: var(--olive);
+    padding: 90px 5%;
+    text-align: center;
+}
+
+.join-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.join-content .section-label {
+    color: var(--coffee);
+}
+
+.join-content h2 {
+    color: var(--cream);
+    font-size: 40px;
+    line-height: 1.3;
+    margin-bottom: 22px;
+}
+
+.join-content > p:not(.section-label) {
+    color: #E5DED2;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.join-button {
+    display: inline-block;
+    background-color: var(--coffee);
+    color: var(--white);
+    padding: 14px 30px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.join-button:hover {
+    background-color: var(--brown);
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.footer {
+    background-color: var(--olive-dark);
+    color: var(--cream);
+    padding: 60px 5% 20px;
+}
+
+.footer-content {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 40px;
+    padding-bottom: 45px;
+}
+
+.footer-brand .logo {
+    color: var(--cream);
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.footer-brand p {
+    color: #C8C5B9;
+    font-size: 14px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-links h3 {
+    color: var(--coffee);
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    color: #E5DED2;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: var(--coffee);
+}
+
+.footer-bottom {
+    max-width: 1150px;
+    margin: auto;
+    padding-top: 22px;
+    border-top: 1px solid rgba(255,255,255,0.15);
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.footer-bottom p {
+    color: #C8C5B9;
+    font-size: 13px;
+}
+
+/* =====================================
+   RESPONSIVE - REMAINING SECTIONS
+===================================== */
+
+@media (max-width: 900px) {
+
+    .book-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .review-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+
+    .section-title {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .book-grid,
+    .review-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .book-cover {
+        height: 300px;
+    }
+
+    .join-content h2 {
+        font-size: 30px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+    }
+}
