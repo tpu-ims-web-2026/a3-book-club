@@ -1,0 +1,623 @@
+
+/* =====================================
+   BOOKNEST - BOOK DETAIL PAGE
+   Main Design
+===================================== */
+
+:root {
+    --olive: #354B3C;
+    --olive-dark: #26392D;
+    --sage: #A3AD98;
+    --coffee: #B69A7C;
+    --cream: #F3EBDD;
+    --white: #FFFFFF;
+    --brown: #514438;
+    --gray: #817D75;
+    --border: #E5DED2;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: var(--cream);
+    color: var(--brown);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 5%;
+}
+
+
+/* =====================================
+   HEADER
+===================================== */
+
+.header {
+    width: 100%;
+    padding: 22px 7%;
+    background-color: var(--cream);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--border);
+}
+
+.logo {
+    color: var(--olive);
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: -1px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.navbar a {
+    color: var(--brown);
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: var(--coffee);
+}
+
+
+/* =====================================
+   BACK TO BOOKS
+===================================== */
+
+.back-link {
+    margin: 35px 0;
+}
+
+.back-link a {
+    color: var(--olive);
+    font-size: 14px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.back-link a:hover {
+    color: var(--coffee);
+}
+
+
+/* =====================================
+   BOOK DETAIL
+===================================== */
+
+.book-detail {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 55px;
+    align-items: center;
+    padding: 35px 0 70px;
+    border-bottom: 1px solid var(--border);
+}
+
+.book-cover {
+    width: 100%;
+    height: 420px;
+    background-color: #E9E1D5;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(38, 57, 45, 0.12);
+}
+
+.book-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.section-label {
+    color: var(--coffee);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.book-info h1 {
+    color: var(--olive);
+    font-size: 38px;
+    line-height: 1.2;
+    margin-bottom: 12px;
+}
+
+.author {
+    color: var(--gray);
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.description {
+    color: var(--brown);
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+    max-width: 650px;
+}
+
+.book-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.book-meta p {
+    font-size: 14px;
+    color: var(--gray);
+}
+
+.book-meta strong {
+    color: var(--olive);
+}
+
+
+/* =====================================
+   BOOK RATING
+===================================== */
+
+.rating-section {
+    padding: 65px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.rating-section h2,
+.reviews-section h2,
+.add-review-section h2,
+.admin-book-actions h2 {
+    color: var(--olive);
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.rating-summary {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 30px 40px;
+    max-width: 550px;
+}
+
+.average-rating {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.rating-number {
+    color: var(--olive);
+    font-size: 48px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.stars {
+    color: #D5A642;
+    font-size: 19px;
+    letter-spacing: 3px;
+}
+
+.average-rating p,
+.review-count p {
+    color: var(--gray);
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.review-count {
+    text-align: center;
+    border-left: 1px solid var(--border);
+    padding-left: 60px;
+}
+
+.review-count h3 {
+    color: var(--olive);
+    font-size: 35px;
+}
+
+
+/* =====================================
+   MEMBER REVIEWS
+===================================== */
+
+.reviews-section {
+    padding: 65px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.review-card {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 25px;
+    margin-bottom: 20px;
+    transition: box-shadow 0.3s ease;
+}
+
+.review-card:hover {
+    box-shadow: 0 5px 18px rgba(38, 57, 45, 0.08);
+}
+
+.review-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.member-info h3 {
+    color: var(--olive);
+    font-size: 17px;
+}
+
+.member-label {
+    color: var(--gray);
+    font-size: 12px;
+}
+
+.review-date {
+    color: var(--gray);
+    font-size: 12px;
+    margin: 12px 0;
+}
+
+.review-text {
+    color: var(--brown);
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.own-review-label {
+    display: inline-block;
+    color: var(--olive);
+    background-color: #E8EDE5;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 5px 12px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+}
+
+
+/* =====================================
+   REVIEW ACTION BUTTONS
+===================================== */
+
+.review-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.edit-btn,
+.delete-btn {
+    display: inline-block;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 18px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.edit-btn {
+    background-color: var(--olive);
+    color: var(--white);
+}
+
+.edit-btn:hover {
+    background-color: var(--olive-dark);
+}
+
+.delete-btn {
+    background-color: #F2E5DF;
+    color: #994D3F;
+}
+
+.delete-btn:hover {
+    background-color: #E8D3CA;
+}
+
+
+/* =====================================
+   NO REVIEWS MESSAGE
+===================================== */
+
+.no-reviews {
+    background-color: #EAE5D9;
+    border: 1px dashed var(--coffee);
+    border-radius: 8px;
+    padding: 25px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.no-reviews p {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+
+/* =====================================
+   ADD REVIEW FORM
+===================================== */
+
+.add-review-section {
+    padding: 65px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.add-review-section form {
+    display: flex;
+    flex-direction: column;
+    max-width: 650px;
+}
+
+.add-review-section label {
+    color: var(--olive);
+    font-size: 14px;
+    font-weight: bold;
+    margin: 15px 0 8px;
+}
+
+.add-review-section select,
+.add-review-section textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    background-color: var(--white);
+    color: var(--brown);
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.add-review-section select:focus,
+.add-review-section textarea:focus {
+    border-color: var(--olive);
+}
+
+.add-review-section textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.add-review-section textarea::placeholder {
+    color: #A8A39B;
+}
+
+.submit-btn {
+    align-self: flex-start;
+    margin-top: 20px;
+    padding: 13px 28px;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--olive);
+    color: var(--white);
+    font-size: 14px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: var(--olive-dark);
+}
+
+.review-notice {
+    color: var(--gray);
+    font-size: 12px;
+    margin-top: 18px;
+}
+
+
+/* =====================================
+   ADMIN BOOK MANAGEMENT
+===================================== */
+
+.admin-book-actions {
+    margin: 65px 0;
+    padding: 30px;
+    background-color: #EAE5D9;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.admin-description {
+    color: var(--gray);
+    font-size: 14px;
+    margin-bottom: 22px;
+}
+
+.admin-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.admin-buttons form {
+    margin: 0;
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.footer {
+    background-color: var(--olive-dark);
+    color: var(--cream);
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 13px;
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN - TABLET
+===================================== */
+
+@media (max-width: 900px) {
+
+    .book-detail {
+        grid-template-columns: 250px 1fr;
+        gap: 35px;
+    }
+
+    .book-cover {
+        height: 350px;
+    }
+
+    .book-info h1 {
+        font-size: 30px;
+    }
+
+    .rating-summary {
+        gap: 45px;
+    }
+
+    .review-count {
+        padding-left: 40px;
+    }
+
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN - MOBILE
+===================================== */
+
+@media (max-width: 650px) {
+
+    .header {
+        flex-direction: column;
+        gap: 18px;
+        padding: 20px 5%;
+    }
+
+    .logo {
+        font-size: 26px;
+    }
+
+    .navbar {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .navbar a {
+        font-size: 12px;
+    }
+
+    .book-detail {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding-top: 15px;
+    }
+
+    .book-cover {
+        max-width: 280px;
+        height: 350px;
+        margin: auto;
+    }
+
+    .book-info h1 {
+        font-size: 28px;
+    }
+
+    .rating-summary {
+        gap: 25px;
+        justify-content: center;
+        padding: 25px 15px;
+    }
+
+    .rating-number {
+        font-size: 38px;
+    }
+
+    .review-count {
+        padding-left: 25px;
+    }
+
+    .rating-section h2,
+    .reviews-section h2,
+    .add-review-section h2,
+    .admin-book-actions h2 {
+        font-size: 24px;
+    }
+
+    .review-card {
+        padding: 18px;
+    }
+
+    .review-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .review-actions {
+        flex-wrap: wrap;
+    }
+
+    .admin-book-actions {
+        padding: 22px;
+    }
+
+    .back-link {
+        margin: 25px 0;
+    }
+
+}
+
