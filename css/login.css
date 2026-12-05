@@ -1,0 +1,539 @@
+
+/* ==============================
+   BOOKNEST - LOGIN PAGE
+================================ */
+
+/* GLOBAL */
+:root {
+    --olive: #354B3C;
+    --olive-dark: #26392D;
+    --sage: #A3AD98;
+    --coffee: #B69A7C;
+    --cream: #F3EBDD;
+    --white: #FFFFFF;
+    --brown: #514438;
+    --gray: #817D75;
+    --border: #E5DED2;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background-color: var(--cream);
+    color: var(--brown);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+/* ==============================
+   HEADER
+================================ */
+
+.header {
+    width: 100%;
+    min-height: 85px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--olive);
+    position: relative;
+    z-index: 10;
+}
+
+.logo a {
+    font-size: 30px;
+    font-weight: bold;
+    color: var(--cream);
+    letter-spacing: 1px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.navbar a {
+    color: var(--cream);
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: var(--coffee);
+}
+
+.nav-buttons .register-btn {
+    display: inline-block;
+    padding: 11px 25px;
+    background-color: var(--cream);
+    color: var(--olive);
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.nav-buttons .register-btn:hover {
+    background-color: var(--coffee);
+    color: var(--white);
+}
+
+/* ==============================
+   LOGIN SECTION
+================================ */
+
+.login-section {
+    min-height: 700px;
+    padding: 90px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--cream);
+}
+
+.login-container {
+    width: 100%;
+    max-width: 1100px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 80px;
+}
+
+/* ==============================
+   LOGIN INTRO
+================================ */
+
+.login-intro {
+    padding: 20px;
+}
+
+.section-label {
+    color: var(--coffee);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.login-intro h1 {
+    color: var(--olive);
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.login-intro > p:last-child {
+    max-width: 440px;
+    color: var(--gray);
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+/* ==============================
+   LOGIN FORM CARD
+================================ */
+
+.login-form-container {
+    width: 100%;
+    max-width: 480px;
+    padding: 45px 40px;
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    box-shadow: 0 12px 35px rgba(38, 57, 45, 0.08);
+}
+
+.login-form-container h2 {
+    color: var(--olive);
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.form-description {
+    color: var(--gray);
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+/* ==============================
+   ERROR MESSAGE
+================================ */
+
+.error-message {
+    padding: 13px 15px;
+    margin-bottom: 22px;
+    background-color: #FCE8E6;
+    border: 1px solid #E8B8B3;
+    border-radius: 4px;
+    color: #A33D35;
+    font-size: 13px;
+}
+
+.error-message[hidden] {
+    display: none;
+}
+
+/* ==============================
+   FORM GROUPS
+================================ */
+
+.form-group {
+    margin-bottom: 23px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 9px;
+    color: var(--brown);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+    height: 49px;
+    padding: 0 15px;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    outline: none;
+    background-color: #FFFEFC;
+    color: var(--brown);
+    font-size: 14px;
+    transition: border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.form-group input::placeholder {
+    color: #AAA49B;
+}
+
+.form-group input:focus {
+    border-color: var(--olive);
+    box-shadow: 0 0 0 3px rgba(53, 75, 60, 0.08);
+}
+
+/* ==============================
+   PASSWORD FIELD
+================================ */
+
+.password-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.password-wrapper input {
+    padding-right: 75px;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 13px;
+    border: none;
+    background: none;
+    color: var(--olive);
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.toggle-password:hover {
+    color: var(--coffee);
+}
+
+/* ==============================
+   REMEMBER ME
+================================ */
+
+.form-options {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 5px 0 25px;
+}
+
+.remember-me {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--gray);
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.remember-me input {
+    width: 16px;
+    height: 16px;
+    accent-color: var(--olive);
+    cursor: pointer;
+}
+
+/* ==============================
+   LOGIN BUTTON
+================================ */
+
+.login-btn {
+    width: 100%;
+    height: 51px;
+    border: none;
+    border-radius: 4px;
+    background-color: var(--olive);
+    color: var(--white);
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.login-btn:hover {
+    background-color: var(--olive-dark);
+    transform: translateY(-2px);
+}
+
+/* ==============================
+   REGISTER LINK
+================================ */
+
+.register-link {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    text-align: center;
+}
+
+.register-link p {
+    color: var(--gray);
+    font-size: 13px;
+}
+
+.register-link a {
+    color: var(--olive);
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.register-link a:hover {
+    color: var(--coffee);
+}
+
+/* ==============================
+   FOOTER
+================================ */
+
+.footer {
+    background-color: var(--olive-dark);
+    color: var(--cream);
+    padding: 60px 8% 20px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 60px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-bottom: 40px;
+}
+
+.footer-about h2 {
+    font-size: 29px;
+    margin-bottom: 15px;
+    color: var(--cream);
+}
+
+.footer-about p {
+    max-width: 300px;
+    color: var(--sage);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.footer-links h3,
+.footer-account h3 {
+    font-size: 17px;
+    margin-bottom: 18px;
+    color: var(--cream);
+}
+
+.footer-links a,
+.footer-account a {
+    display: block;
+    width: fit-content;
+    margin-bottom: 11px;
+    color: var(--sage);
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover,
+.footer-account a:hover {
+    color: var(--coffee);
+}
+
+.footer-bottom {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-top: 20px;
+    border-top: 1px solid rgba(243, 235, 221, 0.15);
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: var(--sage);
+    font-size: 12px;
+}
+
+/* ==============================
+   TABLET RESPONSIVE
+================================ */
+
+@media (max-width: 900px) {
+
+    .header {
+        padding: 20px 5%;
+    }
+
+    .login-section {
+        padding: 70px 5%;
+    }
+
+    .login-container {
+        gap: 35px;
+    }
+
+    .login-intro h1 {
+        font-size: 38px;
+    }
+
+    .login-form-container {
+        padding: 35px 28px;
+    }
+
+    .footer-content {
+        gap: 30px;
+    }
+}
+
+/* ==============================
+   MOBILE RESPONSIVE
+================================ */
+
+@media (max-width: 650px) {
+
+    .header {
+        flex-direction: column;
+        gap: 18px;
+        padding: 22px 5%;
+    }
+
+    .logo a {
+        font-size: 27px;
+    }
+
+    .navbar {
+        gap: 22px;
+    }
+
+    .navbar a {
+        font-size: 13px;
+    }
+
+    .nav-buttons .register-btn {
+        padding: 9px 22px;
+    }
+
+    .login-section {
+        padding: 55px 6%;
+    }
+
+    .login-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .login-intro {
+        padding: 0;
+        text-align: center;
+    }
+
+    .login-intro h1 {
+        font-size: 36px;
+    }
+
+    .login-intro > p:last-child {
+        margin: 0 auto;
+        font-size: 15px;
+    }
+
+    .login-form-container {
+        max-width: 100%;
+        padding: 32px 23px;
+    }
+
+    .login-form-container h2 {
+        font-size: 27px;
+    }
+
+    .footer {
+        padding: 45px 7% 20px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px 20px;
+    }
+
+    .footer-about {
+        grid-column: 1 / -1;
+    }
+}
+
+/* ==============================
+   SMALL MOBILE
+================================ */
+
+@media (max-width: 380px) {
+
+    .navbar {
+        gap: 14px;
+    }
+
+    .navbar a {
+        font-size: 12px;
+    }
+
+    .login-intro h1 {
+        font-size: 31px;
+    }
+
+    .login-form-container {
+        padding: 27px 18px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-about {
+        grid-column: auto;
+    }
+}
