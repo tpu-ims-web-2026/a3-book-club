@@ -4,7 +4,7 @@
 $host = "localhost";
 $username = "root";
 $password = "";
-$database = "a3_book_club";
+$database = "booknest";
 
 $conn = new mysqli($host, $username, $password, $database);
 
