@@ -72,8 +72,8 @@
                     </div>
 
 
-                    <form action="php/login.php" method="POST">
-      id="login-form">
+                    <form action="login.php" method="POST"
+                          id="login-form">
 
                         <!-- EMAIL -->
                         <div class="form-group">
@@ -235,13 +235,6 @@
             }
 
         });
-// ERROR MESSAGE
-
-        const params = new URLSearchParams(window.location.search);
-
-if (params.has("error")) {
-    document.getElementById("error-message").hidden = false;
-}
     </script>
 
 </body>
