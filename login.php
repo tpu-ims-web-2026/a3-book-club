@@ -26,7 +26,6 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     $result = $stmt->get_result();
 
     if ($result->num_rows === 1) {
-
         $user = $result->fetch_assoc();
 
         if (password_verify($password, $user["password"])) {
@@ -35,17 +34,16 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
             $_SESSION["user_name"] = $user["name"];
             $_SESSION["user_email"] = $user["email"];
 
-            header("Location: index.html");
+            header("Location: /a3-book-club/index.html");
             exit;
         }
     }
 
     echo "Invalid email or password.";
-
     $stmt->close();
 
 } else {
-    header("Location: login.html");
+    header("Location: /a3-book-club/login.html");
     exit;
 }
-?> 
+?>
