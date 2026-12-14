@@ -1,0 +1,134 @@
+/* ADMIN DASHBOARD */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.admin-body {
+    background-color: #F3EBDD;
+    font-family: Georgia, serif;
+    color: #514438;
+    min-height: 100vh;
+}
+
+.admin-header {
+    background-color: #354B3C;
+    padding: 25px 5%;
+    color: #FFFFFF;
+}
+
+.admin-header h1 {
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.admin-nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.admin-nav a {
+    color: #F3EBDD;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.admin-nav a:hover {
+    color: #B69A7C;
+}
+
+.admin-main {
+    max-width: 1150px;
+    margin: 55px auto;
+    padding: 0 5%;
+}
+
+.admin-main h2 {
+    color: #354B3C;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.admin-description {
+    color: #817D75;
+    margin-bottom: 40px;
+}
+
+.admin-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.admin-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E5DED2;
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: 0 5px 15px rgba(38, 57, 45, 0.05);
+}
+
+.admin-card h3 {
+    color: #817D75;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.admin-card p {
+    color: #354B3C;
+    font-size: 38px;
+    font-weight: bold;
+}
+
+.admin-management {
+    background-color: #FFFFFF;
+    border: 1px solid #E5DED2;
+    border-radius: 8px;
+    padding: 30px;
+}
+
+.admin-management h3 {
+    color: #354B3C;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.admin-button {
+    display: inline-block;
+    background-color: #354B3C;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 5px;
+    margin: 5px 10px 5px 0;
+}
+
+.admin-button:hover {
+    background-color: #26392D;
+}
+
+.admin-footer {
+    background-color: #26392D;
+    color: #F3EBDD;
+    text-align: center;
+    padding: 22px;
+    margin-top: 70px;
+}
+
+@media (max-width: 700px) {
+    .admin-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-main h2 {
+        font-size: 29px;
+    }
+
+    .admin-header h1 {
+        font-size: 25px;
+    }
+}

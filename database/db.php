@@ -1,14 +1,5 @@
 <?php
-$host = "localhost";
-$username = "root";
-$password = "";
-$database = "booknest";
 
-$conn = new mysqli($host, $username, $password, $database);
+require_once __DIR__ . "/../config.php";
 
-if ($conn->connect_error) {
-    die("Database connection failed: " . $conn->connect_error);
-}
-
-$conn->set_charset("utf8mb4");
 ?>
