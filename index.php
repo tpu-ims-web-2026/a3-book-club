@@ -1,4 +1,6 @@
-
+<?php
+session_start();
+?>
 <!DOCTYPE html>
 <html lang="en">
 
@@ -29,10 +31,27 @@
                 <li><a href="#join">Community</a></li>
             </ul>
 
-            <div class="nav-actions">
-                <a href="login.html" class="login-button">Log In</a>
-                <a href="register.html" class="nav-button">Sign Up</a>
-            </div>
+           <div class="nav-actions">
+
+    <?php if (isset($_SESSION['user_id'])): ?>
+
+       <span>
+    Welcome, <?= htmlspecialchars($_SESSION['name'] ?? 'Member') ?>
+    (<?= htmlspecialchars(ucfirst($_SESSION['role'] ?? 'member')) ?>)
+</span>
+
+        <a href="includes/auth.php?logout=1" class="login-button">
+            Log Out
+        </a>
+
+    <?php else: ?>
+
+        <a href="login.html" class="login-button">Log In</a>
+        <a href="register.html" class="nav-button">Sign Up</a>
+
+    <?php endif; ?>
+
+</div>
 
         </nav>
     </header>
