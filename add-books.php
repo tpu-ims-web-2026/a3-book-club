@@ -95,11 +95,11 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
 <header class="header">
     <div class="logo">
-        <a href="index.html">BookNest</a>
+        <a href="index.php">BookNest</a>
     </div>
 
     <nav class="navbar">
-        <a href="index.html">Home</a>
+        <a href="index.php">Home</a>
         <a href="books.html">Books</a>
         <a href="club.html">Our Club</a>
     </nav>
@@ -187,7 +187,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
         <div class="footer-links">
             <h3>Quick Links</h3>
-            <a href="index.html">Home</a>
+            <a href="index.php">Home</a>
             <a href="books.html">Books</a>
             <a href="club.html">Our Club</a>
         </div>

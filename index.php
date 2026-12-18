@@ -19,7 +19,7 @@ session_start();
     <header>
         <nav class="navbar">
 
-            <a href="index.html" class="logo">
+            <a href="index.php" class="logo">
                 BookNest
             </a>
 
@@ -200,7 +200,7 @@ session_start();
 
                     <span class="book-category">Novel</span>
 
-                    <a href="books-detail.html?id=7" class="book-link">
+                    <a href="books-detail.php?id=7" class="book-link">
     View Details →
 </a>
                 </div>
@@ -230,7 +230,7 @@ session_start();
 
                     <span class="book-category">Dystopian Fiction</span>
 
-                    <a href="books-detail.html?id=6" class="book-link">
+                    <a href="books-detail.php?id=6" class="book-link">
     View Details →
 </a>
 
@@ -261,7 +261,7 @@ session_start();
 
                     <span class="book-category">Fiction</span>
 
-                    <a href="books-detail.html?id=8" class="book-link">
+                    <a href="books-detail.php?id=8" class="book-link">
     View Details →
 </a>
 
@@ -292,7 +292,7 @@ session_start();
 
                     <span class="book-category">Classic</span>
 
-                    <a href="books-detail.html?id=9" class="book-link">
+                    <a href="books-detail.php?id=9" class="book-link">
     View Details →
 </a>
 
@@ -459,7 +459,7 @@ session_start();
 
             <div class="footer-brand">
 
-                <a href="index.html" class="logo">
+                <a href="index.php" class="logo">
                     BookNest
                 </a>
 

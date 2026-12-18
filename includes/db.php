@@ -63,7 +63,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST" && $book) {
                     $comment
                 ]);
 
-                header("Location: /a3-book-club/books-detail.php?id=" . $book_id);
+                header("Location: books-detail.php?id=" . $book_id);
                 exit;
             }
         }
@@ -312,7 +312,7 @@ if ($book) {
         <?php if (isset($_SESSION["user_id"])): ?>
 
             <form
-                action="/a3-book-club/books-detail.php?id=<?= $book_id ?>"
+                action="books-detail.php?id=<?= $book_id ?>"
                 method="POST"
             >
 

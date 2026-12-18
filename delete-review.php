@@ -53,7 +53,7 @@ $delete->execute([$review_id]);
 
 // Return to book details
 header(
-    "Location: /a3-book-club/books-detail.php?id=" .
+    "Location: books-detail.php?id=" .
     (int) $review["book_id"]
 );
 
