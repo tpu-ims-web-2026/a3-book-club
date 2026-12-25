@@ -1,9 +1,9 @@
 <?php
 
-$host = "sql310.infinityfree.com";
-$database = "if0_43719353_booknest";
-$username = "if0_43719353";
-$password = "RQotp4B5Nglqn";
+$host = "***";
+$database = "***";
+$username = "*****";
+$password = "***";
 
 try {
     $pdo = new PDO(
